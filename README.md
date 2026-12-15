@@ -38,6 +38,7 @@ Feel free to add your own project(s)—just fork and make a pull request! We sug
 - **[QuestCraftPlusPlus/QuestCraft](https://github.com/QuestCraftPlusPlus/QuestCraft)** - A port of Minecraft: Java Edition to the Meta Quest Platform
 - **[Th0rgal/shard](https://github.com/Th0rgal/shard)** - Open-source Minecraft launcher with declarative profiles, content-addressed storage, and Modrinth integration
 - **[Voxelum/x-minecraft-launcher](https://github.com/Voxelum/x-minecraft-launcher)** - A Minecraft launcher focusing on modern UX and disk efficiency
+- **[Swarties/SaturnLauncher](https://github.com/swarties/SaturnLauncher)** - A Minecraft Launcher that focuses on delivering a lot of features and a nice UX while still being very light on cpu and ram usage
 
 ## Libraries
 
