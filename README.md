@@ -30,6 +30,7 @@ Feel free to add your own project(s)—just fork and make a pull request! We sug
 
 - **[ATLauncher/ATLauncher](https://github.com/ATLauncher/ATLauncher)** - A launcher for Minecraft which allows you to download and install modpacks easily and quickly
 - **[Jackzmc/craftymc](https://github.com/Jackzmc/craftymc)** - Yet another cross-platform launcher with a familiar launcher design
+- **[fatlard1993/ender-launcher](https://github.com/fatlard1993/ender-launcher)** - A launcher that installs mods from their own releases, Modrinth and CurseForge, scans what each jar's code can reach, and shows players who made their mods and how to support them
 - **[jfmods/inceptum](https://git.frohnmeyer-wds.de/JfMods/Inceptum)** - An advanced launcher, server launcher and mod manager for Minecraft
 - **[modrinth/code/apps/app](https://github.com/modrinth/code/tree/main/apps/app)** - The official Modrinth launcher which can be used as a CLI, GUI, and library
 - **[MultiMC/Launcher](https://github.com/MultiMC/Launcher)** - A power-user launcher for Minecraft that allows you to easily manage multiple installations at once
@@ -116,6 +117,7 @@ Feel free to add your own project(s)—just fork and make a pull request! We sug
 ## Miscellaneous
 
 - **[MCBanners/banner-api](https://github.com/MCBanners/banner-api)** ([mcbanners.com](https://mcbanners.com/modrinth)) - A banner generator with a banner for Modrinth project information
+- **[fatlard1993/ender-index](https://github.com/fatlard1993/ender-index)** ([Website](https://fatlard1993.github.io/ender-index/)) - A search for mods and modpacks found where their source lives, with what each jar's code can reach, woven with Modrinth's results
 - **[relitrix/mic](https://github.com/relitrix/mic)** - A tool for checking .jar(s) integrity with Modrinth API.
 - **[astrooom/Minecraft-Serverpack-Installer](https://github.com/astrooom/Minecraft-Serverpack-Installer)** - A Python script made to install modpacks
 - **[ModdingX/ModListCreator](https://github.com/ModdingX/ModListCreator)** - A tool to create a nice looking modlist for modpacks, or a changelog by giving two modpack exports
