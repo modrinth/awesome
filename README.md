@@ -15,6 +15,7 @@ Feel free to add your own project(s)—just fork and make a pull request! We sug
 - **[Deftu/DeftuDownloadCounter](https://github.com/Deftu/DeftuDownloadCounter)** (archived) - A (self-hosted) bot which tracks download milestones (100, 200, 1000, 2000, etc)
 - **[modrunner/discord-bot](https://github.com/modrunner/discord-bot)** - A bot that allows both searching for and tracking updates for projects
 - **[PinkGoosik/kitsun](https://github.com/PinkGoosik/kitsun)** - A bot designed to provide simple features for Minecraft modding-themed servers
+- **[ChiefArug/MinecraftDiscordHelperBot](https://github.com/ChiefArug/MinecraftDiscordHelperBot)** ([Website](https://waifu.chiefarug.workers.dev/)) aka ChiefArug's WAIFU - A bot that lets you search Minecraft mods by their code and mod metadata, for help solving crashes
 - **[The-Cutie-Corporation/ModrinthUpdatesBot](https://github.com/The-Cutie-Corporation/ModrinthUpdatesBot)** - A bot which tracks project updates
 - **[No767/Rin](https://github.com/No767/Rin)** (archived) - A bot with a command for searching mods on Modrinth
 
